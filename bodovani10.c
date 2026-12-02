@@ -427,8 +427,9 @@ void list_dtor(List* list)
     { 
         last = i->next;
 
+        i->next = NULL;
         free(i);
-        
+
         i = last;
     }
 
